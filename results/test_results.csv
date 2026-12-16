@@ -1,0 +1,7 @@
+Test_ID,Test_Name,Input_Key,Commanded_Linear_X_mps,Commanded_Angular_Z_rads,Expected_Robot_Motion,Observed_Topic_Value,Gazebo_Visual_Observation,Test_Status,Notes
+TC-01,Forward Motion,i,0.5,0,Robot moves straight forward along +X axis,Robot moves straight forward along +X axis,Done,RAN,Baseline forward drive test
+TC-02,Backward Motion,,-0.5,0,Robot moves straight backward along -X axis,Robot moves straight backward along -X axis,Done,RAN,Baseline reverse drive test
+TC-03,Left Turn,j,0,1,Robot rotates counter-clockwise in place,Robot rotates counter-clockwise in place,Done,RAN,In-place left yaw rotation
+TC-04,Right Turn,l,0,-1,Robot rotates clockwise in place,Robot rotates clockwise in place,Done,RAN,In-place right yaw rotation
+TC-05,Stop Command,k,0,0,Robot decelerates and stops immediately,Robot decelerates and stops immediately,Done,RAN,Zero velocity brake command
+TC-06,Simulation Restart & Repeat,Ctrl+C / Relaunch,0,0,Simulation resets and teleop commands work reliably,Simulation resets and teleop commands work reliably,Done,RAN,Verifies persistence and repeatability
